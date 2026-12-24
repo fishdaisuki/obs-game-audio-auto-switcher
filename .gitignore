@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build output
+build/
+build_dir*/
+dist/
+*.spec
+
+# Runtime data and local diagnostics
+config.json
+switcher.log
+selftest.log
+*.log
+_tmp/
+OBSGameAudioAutoSwitcher-watcher-startup.log
+
+# Local release assets (upload to GitHub Releases; do not commit)
+release-assets/
+
+# Editors and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,27 @@
+{
+  "obs_host": "127.0.0.1",
+  "obs_port": 4455,
+  "obs_password": "",
+  "source_name": "",
+  "auto_setup_source": "",
+  "auto_switch": true,
+  "poll_seconds": 1.0,
+  "autostart_with_obs": false,
+  "extra_game_exes": [],
+  "extra_excluded_exes": [],
+  "game_path_hints": [
+    "\\steamapps\\common\\",
+    "\\steamapps\\workshop\\",
+    "\\epic games\\",
+    "\\gog games\\",
+    "\\gog galaxy\\games\\",
+    "\\riot games\\",
+    "\\battle.net\\",
+    "\\xboxgames\\",
+    "\\ubisoft game launcher\\games\\",
+    "\\ea games\\",
+    "\\origin games\\",
+    "\\program files (x86)\\steam\\steamapps\\"
+  ],
+  "language": "en"
+}
