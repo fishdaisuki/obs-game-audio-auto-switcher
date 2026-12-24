@@ -59,5 +59,9 @@ Important notes
 
 4. Please be aware: OBS's "Application Audio Capture (BETA)" has a known issue that may cause distorted, robotic, or popping game audio. If this happens, try reloading the source or using Desktop Audio temporarily.
 
+Development disclosure
+----------------------
+This project was developed with the help of AI coding tools. The maintainer set the requirements, tested the application, and is responsible for this release.
+
 繁體中文說明：README.zh-TC.txt
 简体中文说明：README.zh-SC.txt

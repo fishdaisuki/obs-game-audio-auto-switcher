@@ -15,6 +15,7 @@ Initial public release.
 - Excluded Windows screenshot and overlay processes (including `ScreenClippingHost.exe`) from game detection so taking a screenshot does not redirect Game Audio.
 - One-click setup enables the OBS WebSocket server when needed, creates or reuses the `Game Audio` Application Audio Capture source, selects/creates a scene, and mutes Desktop Audio inputs.
 - Added a known-issue note about OBS's Application Audio Capture (BETA) to all READMEs.
+- Added an AI-assisted development disclosure to the README files.
 
 ### Known issues
 
@@ -25,4 +26,4 @@ Initial public release.
 ### Release asset
 
 - `OBSGameAudioAutoSwitcher_v1.0.zip`
-- SHA-256: `DFDCE1B2C0C0E1538BCF1A0536F2BD4A8E6F32D8DCCD406FF0B4DA4F73B4AD34`
+- SHA-256: `FEBD737309687470135900012CEF4CA459082EB31EC2EAAC23D6E463CF97B84F`

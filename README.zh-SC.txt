@@ -59,5 +59,9 @@ OBS Game Audio Auto Switcher 1.0
 
 4. 请留意：OBS 的「应用程序音频采集 (BETA)」存在已知问题，可能导致游戏音频出现失真、电音或爆音。如遇此情况，可尝试重新加载来源，或暂时改用 Desktop Audio。
 
+开发说明
+--------
+本项目使用 AI 编程工具辅助开发。需求、测试及最终发布由维护者负责。
+
 繁體中文說明：README.zh-TC.txt
 English README: README.en.txt

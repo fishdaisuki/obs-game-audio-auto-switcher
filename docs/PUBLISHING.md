@@ -22,7 +22,7 @@ Replace `<your-github-username>` with your GitHub username before posting.
    - Upload `release-assets/OBSGameAudioAutoSwitcher_v1.0.zip` as the release asset.
    - Optionally attach `release-assets/SHA256SUMS.txt` for download verification.
    - Keep the SHA-256 in the release notes:
-     `DFDCE1B2C0C0E1538BCF1A0536F2BD4A8E6F32D8DCCD406FF0B4DA4F73B4AD34`
+     `FEBD737309687470135900012CEF4CA459082EB31EC2EAAC23D6E463CF97B84F`
 4. Do **not** commit the zip, `config.json`, logs, or `.venv`. The included `.gitignore` excludes them. `release-assets/` is intentionally local-only; upload its zip using the GitHub Release form.
 5. Pin the repository and add topics such as `obs`, `obs-studio`, `audio`, `windows`, `python`.
 
@@ -48,6 +48,7 @@ Replace `<your-github-username>` with your GitHub username before posting.
 - 這個工具沒有程式碼簽章，Windows 第一次執行時可能會顯示「未知的發行者」警告。
 - OBS 的「應用程式音訊擷取 (BETA)」有已知問題，可能導致遊戲音訊出現失真、電音或爆音；遇到時可先重新載入來源或改用 Desktop Audio。
 - 本工具不是 OBS 官方工具，與 OBS Project 沒有關係。
+- 本工具使用 AI 編碼工具輔助開發；需求、測試及最終發佈由維護者負責。
 
 歡迎試用及回報問題，謝謝！
 
@@ -60,6 +61,7 @@ A small Windows tool that follows your game and switches OBS's Application Audio
 Download: https://github.com/fishdaisuki/obs-game-audio-auto-switcher/releases/latest
 
 Unsigned build; see README for known OBS (BETA) issues.
+Built with AI assistance.
 
 #OBSStudio #StreamingTools
 
